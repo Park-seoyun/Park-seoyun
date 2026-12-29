@@ -16,3 +16,4 @@ jobs:
           timezone: Asia/Seoul
           style: felt
           picture: both
+          background: ranch
