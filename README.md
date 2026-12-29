@@ -51,4 +51,8 @@
     <source media="(prefers-color-scheme: dark)" srcset="./sheep-dark.svg">
     <img src="./sheep.svg" alt="git-baack today's sheep" width="100%">
   </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./sheep-grass-dark.svg">
+    <img src="./sheep-grass.svg" alt="git-baack grass" width="100%">
+  </picture>
 </div>
