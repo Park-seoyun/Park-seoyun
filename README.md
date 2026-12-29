@@ -42,3 +42,13 @@
   <img src="https://img.shields.io/badge/VSCode-2C2C32.svg?style=for-the-badge&logo=visual-studio-code&logoColor=22ABF3" />&nbsp
   <img src="https://img.shields.io/badge/Postman-2C2C32.svg?style=for-the-badge&logo=postman&logoColor=FF6C37" />&nbsp
 </div>
+
+<br>
+
+<!--git-baack 양-->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./sheep-dark.svg">
+    <img src="./sheep.svg" alt="git-baack today's sheep" width="100%">
+  </picture>
+</div>
